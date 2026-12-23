@@ -1,0 +1,49 @@
+@import url('https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Playfair Display", serif;
+}
+
+body {
+    color: #ead3d3;
+}
+.header{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 20px 10%;
+    background: #2a880b;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 100%;
+}
+
+.logo{
+    font-size: 32px;
+    color: #ead3d3;
+    text-decoration: none;
+    font-weight: 700;
+}
+.navber a {
+    font-size: 18px;
+    color: #ead3d3;
+    text-decoration: none;
+    font-weight: 500;
+    margin-left: 30px;
+}
+.navber a:hover{
+    color: #061801;
+    transition: ease-in-out;
+}
+.main {
+    min-height: 100vh;
+    background: url('./images/bgimagetwo.jpeg') ;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
