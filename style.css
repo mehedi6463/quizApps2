@@ -10,6 +10,8 @@
 body {
     color: #ead3d3;
 }
+
+/* header css */
 .header{
     position: fixed;
     top: 0;
@@ -41,6 +43,8 @@ body {
     color: #3cfa07;
     transition: ease-in-out;
 }
+
+/* main section */
 .main {
     min-height: 100vh;
     background: url('./images/bgimagetwo.jpeg') ;
@@ -90,6 +94,8 @@ body {
     background: #0900002b;
 
 }
+
+/* popup quize guid */
 .popup-info {
     position: absolute;
     top: 50%;
@@ -99,6 +105,8 @@ body {
     background: #e0eadd;
     border-radius: 10px;
     padding: 10px 20px;
+    opacity: 0;
+    pointer-events: none;
 }
 .popup-info h2 {
     font-size: 40px;
