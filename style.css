@@ -117,7 +117,10 @@ body {
     display: flex;
     justify-content: space-between;
     align-items: center;
+    border-top: 1px solid #1f7d05fe;
+    margin-top: 10px;
     padding: 20px 0;
+
 }
 .popup-info .btn-group .info-btn{
     display: inline-flex;
@@ -128,16 +131,27 @@ body {
     width: 120px;
     height: 45px;
     color: #e0eadd;
-    background-color: #165205;
+    background-color: #1f7d05fe;
     border: 2px solid #1f7d05fe;
     border-radius: 5px;
     cursor: pointer;
     transition: .5s;
     text-decoration: none;
-
+    box-shadow: 0, 0, 0, .1;
 }
-.popup-info .btn-group .info-btn:hover {
+.popup-info .btn-group .info-btn:nth-child(1) {
     font-weight: 700;
     background: #04470d00;
     color: #1f7d05fe;
+}
+.popup-info .btn-group .info-btn:nth-child(1):hover {
+    font-weight: 700;
+    border: 2px solid #cb0e0e;
+    background: #cb0e0e;
+    color: #e0eadd;
+}
+.popup-info .btn-group .info-btn:nth-child(2):hover {
+    font-weight: 700;
+    background: #04470d;
+    color: #e0eadd;
 }
