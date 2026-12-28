@@ -1,7 +1,14 @@
 //section varriable
 let mainSection = document.querySelector('.main');
 let popupInfo = document.querySelector('.popup-info');
-let quizSection = document.querySelector('.quiz-section')
+let quizSection = document.querySelector('.quiz-section');
+let questionText = document.querySelector('.question-text');
+let optionList = document.querySelector('.option-list');
+let questionProgress = document.querySelector('.question-progress');
+let scoreDisplay = document.querySelector('.header-score');
+let nextBtn = document.querySelector('.next-btn');
+let currentQuestionIndex = 0;
+let score = 0;
 
 //button varriable
 let startBtn = document.querySelector('.start-btn');
