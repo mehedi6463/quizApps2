@@ -40,9 +40,15 @@ continueBtn.onclick =() =>{
 }
 //next button
 let questionCount = 0;
+let questionNumber = 1;
+
 nextBtn.onclick = () => {
-    questionCount ++;
-    showQuestion(questionCount);
+    if (questionCount < questions.length -1) {
+        questionCount ++;
+        showQuestion(questionCount);    
+    }else{
+        console.log('done')
+    }
 
 }
 
