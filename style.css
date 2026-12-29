@@ -94,21 +94,22 @@ body {
     margin-bottom: 30px;
 }
 .home-content .start-btn {
-    font-size: 22px;
+ font-size: 22px;
     font-weight: 500;
-    width: 190px;
-    height: 55px;
+    width: 150px;
+    height: 60px;
     color: #e0eadd;
-    background-color: #165205;
+    background-color: #0900002b;
     border: 2px solid #1f7d05fe;
     border-radius: 5px;
     cursor: pointer;
     transition: .5s;
+    text-decoration: none;
+    box-shadow: 0, 0, 0, .1;
 }
 .home-content .start-btn:hover {
     font-weight: 700;
-    background: #0900002b;
-
+     background: #1a7102;
 }
 
 /* popup quize guid */
@@ -117,7 +118,7 @@ body {
     top: 50%;
     left: 50%;
     transform: translate(-50%, -50%);
-    width: 610px;
+    width: 600px;
     background: #e0eadd;
     border-radius: 10px;
     padding: 30px;
@@ -187,7 +188,7 @@ body {
 
 .quiz-section {
     position: relative;
-    /* left: -50%; */
+    left: -50%;
     width: 100%;
     background-color: #04470d;
     display: flex;
@@ -209,6 +210,16 @@ body {
     padding: 30px;
     display: flex;
     flex-direction: column;
+    opacity: 0;
+    pointer-events: none;
+    transform: scale(.9);
+}
+.quiz-section .quiz-box.active{
+    opacity: 1;
+    pointer-events: auto;
+    transform: scale(1);
+    transition: 1s ease;
+    transition-delay: 1s;
 }
 .quiz-box h2 {
     font-size: 32px;
@@ -231,10 +242,21 @@ body {
     color: #ebf7e8fe;
     font-weight: 500;
 }
+.quiz-header .question-progress {
+    font-size: 18px;
+    font-weight: 400;
+}
 .quiz-header .header-score {
-    background: #1f7d05;
-    border-radius: 7px;
-    padding: 7px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 18px;
+    font-weight: 500;
+    width: 130px;
+    height: 50px;
+    color: #e0eadd;
+    background-color: #1f7d05fe;
+    border-radius: 5px;
 }
 .quiz-box .question-text {
     font-size: 24px;
@@ -262,20 +284,21 @@ body {
 }
 
 .quiz-box .quiz-footer .next-btn {
-    font-size: 22px;
+    font-size: 16px;
     font-weight: 500;
-    width: 190px;
-    height: 55px;
+    width: 130px;
+    height: 50px;
     color: #e0eadd;
-    background-color: #165205;
+    background-color: #0900002b;
     border: 2px solid #1f7d05fe;
     border-radius: 5px;
     cursor: pointer;
     transition: .5s;
+    box-shadow: 0, 0, 0, .1;
 }
 .quiz-box .quiz-footer .next-btn:hover {
     font-weight: 700;
-    background: #0900002b;
+    background: #1a7102;
 }
 .quiz-box .quiz-footer .question-total {
     font-size: 20px;

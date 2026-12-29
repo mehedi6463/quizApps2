@@ -1,20 +1,20 @@
-//section varriable
-let mainSection = document.querySelector('.main');
-let popupInfo = document.querySelector('.popup-info');
-let quizSection = document.querySelector('.quiz-section');
-let questionText = document.querySelector('.question-text');
-let optionList = document.querySelector('.option-list');
-let questionProgress = document.querySelector('.question-progress');
-let scoreDisplay = document.querySelector('.header-score');
-let nextBtn = document.querySelector('.next-btn');
-let currentQuestionIndex = 0;
-let score = 0;
-
 //button varriable
 let startBtn = document.querySelector('.start-btn');
 let continueBtn = document.querySelector('.continue-btn');
 let exitBtn = document.querySelector('.exit-btn');
+let nextBtn = document.querySelector('.next-btn');
+let submitBtn =document.querySelector('submit-btn');
 
+
+//section varriable
+let mainSection = document.querySelector('.main');
+let popupInfo = document.querySelector('.popup-info');
+let quizSection = document.querySelector('.quiz-section');
+let quizBox = document.querySelector('.quiz-box');
+let questionText = document.querySelector('.question-text');
+let optionList = document.querySelector('.option-list');
+let questionProgress = document.querySelector('.question-progress');
+let scoreDisplay = document.querySelector('.header-score');
 
 // start btn open popup
 startBtn.onclick = () => {
@@ -34,5 +34,28 @@ continueBtn.onclick =() =>{
     quizSection.classList.add('active');
     popupInfo.classList.remove('active');
     mainSection.classList.remove('active');
+    quizBox.classList.add('active');
 
+    showQuestion(0);
+}
+//next button
+let questionCount = 0;
+nextBtn.onclick = () => {
+    questionCount ++;
+    showQuestion(questionCount);
+
+}
+
+
+//getting question and option from array
+function showQuestion(index) {
+    questionText.textContent = `${questions[index].id}. ${questions[index].question}`;
+
+    let optionTag =`
+    <div class="option"><span>${questions[index].options[0]}</span></div>
+    <div class="option"><span>${questions[index].options[1]}</span></div>
+    <div class="option"><span>${questions[index].options[2]}</span></div>
+    <div class="option"><span>${questions[index].options[3]}</span></div>
+    `
+   optionList.innerHTML = optionTag;
 }
