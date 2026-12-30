@@ -37,15 +37,20 @@ continueBtn.onclick =() =>{
     quizBox.classList.add('active');
 
     showQuestion(0);
+    questionNumber(1);
 }
 //next button
 let questionCount = 0;
-let questionNumber = 1;
+let questionNumb = 1;
 
 nextBtn.onclick = () => {
     if (questionCount < questions.length -1) {
         questionCount ++;
-        showQuestion(questionCount);    
+        showQuestion(questionCount);
+        
+        questionNumb++;
+        questionNumber(questionNumb);
+
     }else{
         console.log('done')
     }
@@ -68,6 +73,6 @@ function showQuestion(index) {
 
 //question count
 function questionNumber(p) {
-    const questionTotal = document.querySelector('question-total');
-    questionTotal.textContent =`${p} of ${questions.length} Question`;
+    const questionTotal = document.querySelector('.question-total');
+    questionTotal.textContent =`${p} of ${questions.length} Questions`;
 }
