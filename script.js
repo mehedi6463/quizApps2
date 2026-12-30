@@ -65,3 +65,9 @@ function showQuestion(index) {
     `
    optionList.innerHTML = optionTag;
 }
+
+//question count
+function questionNumber(p) {
+    const questionTotal = document.querySelector('question-total');
+    questionTotal.textContent =`${p} of ${questions.length} Question`;
+}
