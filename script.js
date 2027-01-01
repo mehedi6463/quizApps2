@@ -69,6 +69,32 @@ function showQuestion(index) {
     <div class="option"><span>${questions[index].options[3]}</span></div>
     `
    optionList.innerHTML = optionTag;
+
+   //selecting option onclick
+    const option = optionList.querySelectorAll('.option');
+    for (let i = 0; i < option.length; i++) {
+        option[i].setAttribute('onclick', 'optionSelected(this)');
+    }
+
+}
+//answer checking
+function optionSelected(answer) {
+    let userAns = answer.textContent.trim()[0];
+    let correctAns = questions[questionCount].answer;
+
+    if (userAns === correctAns) {
+        console.log('correct answer');
+        answer.classList.add('correct');
+
+    }else{
+        // console.log('wrong answer');
+        answer.classList.add('incorrect');
+    }
+
+    //if user selected answer then disabled all options
+    for (let i = 0; i < optionList.children.length; i++) {
+        optionList.children[i].classList.add('disabled');
+    }
 }
 
 //question count
