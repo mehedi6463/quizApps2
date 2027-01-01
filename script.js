@@ -81,6 +81,7 @@ function showQuestion(index) {
 function optionSelected(answer) {
     let userAns = answer.textContent.trim()[0];
     let correctAns = questions[questionCount].answer;
+    let allOptions = optionList.children.length;
 
     if (userAns === correctAns) {
         console.log('correct answer');
@@ -89,10 +90,18 @@ function optionSelected(answer) {
     }else{
         // console.log('wrong answer');
         answer.classList.add('incorrect');
+
+        //if answer is incorrect then automatically selected the correct answer
+        for (let i = 0; i < allOptions; i++) {
+            if (optionList.children[i].textContent.trim()[0] === correctAns) {
+                optionList.children[i].classList.add('correct');
+            }
+        }
     }
+    
 
     //if user selected answer then disabled all options
-    for (let i = 0; i < optionList.children.length; i++) {
+    for (let i = 0; i < allOptions; i++) {
         optionList.children[i].classList.add('disabled');
     }
 }

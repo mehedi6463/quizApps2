@@ -261,7 +261,7 @@ body {
     border-radius: 5px;
 }
 .quiz-box .question-text {
-    font-size: 18px;
+    font-size: 16px;
     font-weight: 600;
     padding: 16px 0px;
 }
@@ -292,7 +292,6 @@ body {
 }
 .option-list .option.disabled{
     pointer-events: none;
-    
 }
 .option-list .option.incorrect{
     border: 2px solid #ff0000;
@@ -327,7 +326,7 @@ body {
     background: #1a7102;
 }
 .quiz-box .quiz-footer .question-total {
-    font-size: 20px;
+    font-size: 16px;
     color: #ebf7e8fe;
     font-weight: 500;
 }
